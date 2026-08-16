@@ -2,7 +2,7 @@ import random
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
-TOKEN = 'YOUR_TELEGRAM_BOT_TOKEN' # BotFather থেকে পাওয়া টোকেন দিন
+TOKEN =8880178445:AAEi9bkQt6Oq9v15M9WhWhqbv85Yn7iwULE  # BotFather থেকে পাওয়া টোকেন দিন
 
 async def signal(update: Update, context: ContextTypes.DEFAULT_TYPE):
     multiplier = round(random.uniform(5.0, 15.0), 2)
